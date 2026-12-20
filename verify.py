@@ -14,8 +14,11 @@ def rows(path):
 
 
 def verify():
+    files = []
     for entry in (ROOT / "SHA256SUMS.txt").read_text().splitlines():
         digest, name = entry.split("  ", 1)
+        if name.startswith("results/") and name.endswith(".csv"):
+            files.append(ROOT / name)
         if hashlib.sha256((ROOT / name).read_bytes()).hexdigest() != digest:
             raise ValueError(f"Checksum mismatch for {name}")
     manifest = rows(ROOT / "interfaces/manifest.csv")
@@ -38,7 +41,8 @@ def verify():
             w, inv = f["W"].astype(np.float64), f["Winv"].astype(np.float64)
             for product in (np.dot(w, inv), np.dot(inv, w)):
                 np.testing.assert_allclose(product, np.eye(d), rtol=0, atol=1e-6)
-    files = sorted((ROOT / "results").glob("*.csv"))
+    if len(set(files)) != 12:
+        raise ValueError("Expected twelve result files")
     count = 0
     for path in files:
         records = rows(path)
