@@ -1,0 +1,73 @@
+prediction,band,interface,matrix,shaper,mean_gain
+velocity,1,Linear,S_B,DiT-B,1.23523
+velocity,2,Linear,S_B,DiT-B,1.10163
+velocity,3,Linear,S_B,DiT-B,1.05663
+velocity,4,Linear,S_B,DiT-B,1.02749
+velocity,5,Linear,S_B,DiT-B,1.00593
+velocity,6,Linear,S_B,DiT-B,0.989889
+velocity,7,Linear,S_B,DiT-B,0.976204
+velocity,8,Linear,S_B,DiT-B,0.964595
+velocity,9,Linear,S_B,DiT-B,0.952344
+velocity,10,Linear,S_B,DiT-B,0.944752
+velocity,11,Linear,S_B,DiT-B,0.932515
+velocity,12,Linear,S_B,DiT-B,0.899056
+velocity,1,Linear,S_L,DiT-L,1.24339
+velocity,2,Linear,S_L,DiT-L,1.12435
+velocity,3,Linear,S_L,DiT-L,1.07869
+velocity,4,Linear,S_L,DiT-L,1.04601
+velocity,5,Linear,S_L,DiT-L,1.01923
+velocity,6,Linear,S_L,DiT-L,0.997863
+velocity,7,Linear,S_L,DiT-L,0.97968
+velocity,8,Linear,S_L,DiT-L,0.963821
+velocity,9,Linear,S_L,DiT-L,0.947351
+velocity,10,Linear,S_L,DiT-L,0.931805
+velocity,11,Linear,S_L,DiT-L,0.912437
+velocity,12,Linear,S_L,DiT-L,0.850411
+velocity,1,Nonlinear affine fit,,DiT-B,1.3615
+velocity,2,Nonlinear affine fit,,DiT-B,1.14578
+velocity,3,Nonlinear affine fit,,DiT-B,1.08175
+velocity,4,Nonlinear affine fit,,DiT-B,1.04767
+velocity,5,Nonlinear affine fit,,DiT-B,1.02213
+velocity,6,Nonlinear affine fit,,DiT-B,1.00505
+velocity,7,Nonlinear affine fit,,DiT-B,0.990739
+velocity,8,Nonlinear affine fit,,DiT-B,0.978837
+velocity,9,Nonlinear affine fit,,DiT-B,0.966946
+velocity,10,Nonlinear affine fit,,DiT-B,0.957726
+velocity,11,Nonlinear affine fit,,DiT-B,0.950714
+velocity,12,Nonlinear affine fit,,DiT-B,1.00833
+velocity,1,Linear,S_S,DiT-S,1.02125
+velocity,2,Linear,S_S,DiT-S,0.914906
+velocity,3,Linear,S_S,DiT-S,0.878349
+velocity,4,Linear,S_S,DiT-S,0.864223
+velocity,5,Linear,S_S,DiT-S,0.877895
+velocity,6,Linear,S_S,DiT-S,0.918062
+velocity,7,Linear,S_S,DiT-S,0.990664
+velocity,8,Linear,S_S,DiT-S,1.07636
+velocity,9,Linear,S_S,DiT-S,1.13659
+velocity,10,Linear,S_S,DiT-S,1.18943
+velocity,11,Linear,S_S,DiT-S,1.23279
+velocity,12,Linear,S_S,DiT-S,1.28016
+x,1,Linear,S_Bx,DiT-B,1.22408
+x,2,Linear,S_Bx,DiT-B,1.10802
+x,3,Linear,S_Bx,DiT-B,1.06785
+x,4,Linear,S_Bx,DiT-B,1.04202
+x,5,Linear,S_Bx,DiT-B,1.02177
+x,6,Linear,S_Bx,DiT-B,1.00496
+x,7,Linear,S_Bx,DiT-B,0.989126
+x,8,Linear,S_Bx,DiT-B,0.974566
+x,9,Linear,S_Bx,DiT-B,0.95827
+x,10,Linear,S_Bx,DiT-B,0.941778
+x,11,Linear,S_Bx,DiT-B,0.920786
+x,12,Linear,S_Bx,DiT-B,0.854803
+x,1,Linear,S_Sx,DiT-S,1.18534
+x,2,Linear,S_Sx,DiT-S,1.09018
+x,3,Linear,S_Sx,DiT-S,1.05639
+x,4,Linear,S_Sx,DiT-S,1.03411
+x,5,Linear,S_Sx,DiT-S,1.01481
+x,6,Linear,S_Sx,DiT-S,0.993971
+x,7,Linear,S_Sx,DiT-S,0.974715
+x,8,Linear,S_Sx,DiT-S,0.966744
+x,9,Linear,S_Sx,DiT-S,0.960734
+x,10,Linear,S_Sx,DiT-S,0.95378
+x,11,Linear,S_Sx,DiT-S,0.944598
+x,12,Linear,S_Sx,DiT-S,0.905286

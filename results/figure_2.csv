@@ -1,0 +1,12 @@
+interface,matrix,total_compute_epochs,fid_50k
+Baseline,,40,28.45
+Baseline,,50,26.15
+Baseline,,60,25.09
+Baseline,,70,24.15
+Baseline,,80,22.90
+Nonlinear,,40,27.63
+Nonlinear,,60,21.37
+Nonlinear,,80,20.00
+Linear (CALI),S_B,40,25.96
+Linear (CALI),S_B,60,22.64
+Linear (CALI),S_B,80,20.81

@@ -1,0 +1,13 @@
+table_2_row,tokenizer,prediction,model,interface,matrix,schedule,weights,setting,fid_50k,sfid,inception_score,precision,recall
+2,RAE-DINOv2,velocity,DiT-B,Nonlinear,,Joint,EMA,"Nonlinear, joint, generative loss",71.02,30.54,26.49,0.347,0.346
+3,RAE-DINOv2,velocity,DiT-B,Nonlinear,,Joint,EMA,"Nonlinear, joint, reference space",195.85,57.81,4.68,0.053,0.016
+4,RAE-DINOv2,velocity,DiT-B,Nonlinear,,"Shape, freeze, continue",EMA,"Nonlinear, continue",20.00,18.73,84.20,0.665,0.487
+5,RAE-DINOv2,velocity,DiT-B,Nonlinear,,"Shape, freeze, restart",EMA,"Nonlinear, restart",20.65,18.72,88.55,0.672,0.463
+7,RAE-MAE,velocity,DiT-B,Baseline,,,EMA,Baseline,51.95,13.98,29.78,0.391,0.536
+8,RAE-MAE,velocity,DiT-B,Linear (CALI),S_B_MAE,"Shape, freeze, continue",EMA,"CALI, continue",44.52,12.60,33.94,0.443,0.543
+,RAE-DINOv2,velocity,DiT-S,Baseline,,,raw,Baseline,53.80,31.95,34.89,0.448,0.362
+,RAE-DINOv2,velocity,DiT-S,Self-shaped,S_S,Restart,raw,"Self-shaped S_S, restart",53.57,31.09,34.64,0.448,0.377
+,RAE-DINOv2,velocity,DiT-S,CALI,S_B,Restart,raw,"CALI S_B, restart",45.05,31.33,41.09,0.493,0.403
+,RAE-DINOv2,x,DiT-S,Baseline,,,raw,Baseline,29.93,23.19,57.44,0.551,0.442
+,RAE-DINOv2,x,DiT-S,Self-shaped,S_Sx,Restart,raw,"Self-shaped S_Sx, restart",27.54,19.18,62.69,0.563,0.457
+,RAE-DINOv2,x,DiT-S,CALI,S_Bx,Restart,raw,"CALI S_Bx, restart",25.93,18.07,64.04,0.588,0.468

@@ -1,0 +1,7 @@
+file,tokenizer,shaper,prediction,freezing_step,channels,dtype,sha256
+S_B.npz,RAE-DINOv2,DiT-B,velocity,12361,768,float32,75819cc1bdf8be9b63dd3604010e17b3adba61a514b61cecf756c1a18d7bb462
+S_S.npz,RAE-DINOv2,DiT-S,velocity,12012,768,float32,7f3c27e666a319879c90c91116f6b477e05dbc59e1e15a8d986689668235efe0
+S_L.npz,RAE-DINOv2,DiT-L,velocity,12465,768,float32,286fd8daed0b3f10e3f954b8adb9a8a0eed505ee480d6d3baaf4a7b1ae13810d
+S_Bx.npz,RAE-DINOv2,DiT-B,x,12361,768,float32,4bc22b99176c5316bd6697fdce44dfe7f48802be36a210de7d836469cb8d7b53
+S_Sx.npz,RAE-DINOv2,DiT-S,x,12012,768,float32,a0f146be9ee3b9dcb3ecab3a740eeb69e3d0112eb5876af3a94b7c5ca4201022
+S_B_MAE.npz,RAE-MAE,DiT-B,velocity,12361,768,float32,1abe7176c7cbb12baf30465e05f51aca386dbc17e32143c197245784154ef1a4

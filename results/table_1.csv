@@ -1,0 +1,11 @@
+prediction,model,interface,matrix,shaper,schedule,fid_50k,guided_fid_50k,cfg_scale,sfid,inception_score,precision,recall
+velocity,DiT-B,Baseline,,,,22.94,11.21,3,19.64,83.57,0.647,0.459
+velocity,DiT-B,CALI,S_B,DiT-B,Continue,20.81,10.00,3,18.95,85.93,0.665,0.479
+velocity,DiT-S,Baseline,,,,56.84,30.23,4,35.32,32.78,0.443,0.365
+velocity,DiT-S,Self-shaped,S_S,DiT-S,Restart,55.65,26.71,4,36.12,32.62,0.468,0.378
+velocity,DiT-S,CALI,S_B,DiT-B,Restart,43.34,20.68,4,30.54,42.33,0.516,0.404
+x,DiT-B,Baseline,,,,7.30,5.91,1.5,11.49,149.78,0.788,0.519
+x,DiT-B,CALI,S_Bx,DiT-B,Continue,7.07,5.54,1.5,10.17,142.91,0.786,0.520
+x,DiT-S,Baseline,,,,27.32,20.55,3,20.57,63.78,0.579,0.431
+x,DiT-S,Self-shaped,S_Sx,DiT-S,Restart,25.36,16.81,3,19.29,67.55,0.603,0.449
+x,DiT-S,CALI,S_Bx,DiT-B,Restart,22.82,15.26,3,18.22,72.36,0.619,0.448

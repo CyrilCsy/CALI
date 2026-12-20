@@ -1,0 +1,33 @@
+setting,total_compute_epochs,raw_fid_10k
+Baseline,10,51.22
+Baseline,20,41.24
+Baseline,30,35.81
+Baseline,40,29.51
+Baseline,50,37.76
+Baseline,60,30.87
+Baseline,70,29.87
+Baseline,80,29.21
+Generative loss only,10,100.60
+Generative loss only,20,97.38
+Generative loss only,30,91.09
+Generative loss only,40,90.28
+Generative loss only,50,87.08
+Generative loss only,60,82.30
+Generative loss only,70,78.85
+Generative loss only,80,71.81
+Detach output,10,63.92
+Detach output,20,49.49
+Detach output,30,43.00
+Detach output,40,43.99
+Detach output,50,44.97
+Detach output,60,38.90
+Detach output,70,36.29
+Detach output,80,39.22
+Detach error,10,46.78
+Detach error,20,36.32
+Detach error,30,30.51
+Detach error,40,31.60
+Detach error,50,30.89
+Detach error,60,32.00
+Detach error,70,29.50
+Detach error,80,25.93

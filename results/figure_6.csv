@@ -1,0 +1,8 @@
+prediction,model,shaper_size,shaper,matrix,schedule,fid_50k_reduction_pct
+velocity,DiT-S,same,DiT-S,S_S,Restart,2.1
+velocity,DiT-S,wider,DiT-B,S_B,Restart,23.7
+x,DiT-S,same,DiT-S,S_Sx,Restart,7.2
+x,DiT-S,wider,DiT-B,S_Bx,Restart,16.5
+velocity,DiT-B,same,DiT-B,S_B,Continue,9.3
+velocity,DiT-B,wider,DiT-L,S_L,Restart,10.1
+x,DiT-B,same,DiT-B,S_Bx,Continue,3.1

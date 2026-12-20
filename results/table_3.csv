@@ -1,0 +1,7 @@
+prediction,interface,matrix,schedule,variance_captured_pct,top384_projection_error_pct,width_floor_pct,total_mse_z,inside_mse_z,oracle_or_reconstruction_fid_10k,sample_fid_10k
+,Reconstruction,,,,,,,,4.47,
+velocity,Baseline,,,96.6,6.9,68.9,1.124,0.352,10.83,56.26
+velocity,Self-shaped,S_S,Restart,93.2,12.1,68.4,1.223,0.378,8.71,56.37
+velocity,CALI,S_B,Restart,97.6,4.7,64.5,1.169,0.342,7.95,47.55
+x,Baseline,,,99.1,2.5,57.3,0.727,0.317,5.23,32.54
+x,CALI,S_Bx,Restart,99.4,1.9,50.6,0.703,0.301,5.00,28.28

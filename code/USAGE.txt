@@ -1,0 +1,41 @@
+CALI interfaces and shaping losses
+
+Use Python 3 with compatible PyTorch 2.x and NumPy installations. Run the
+following example from code/ on CPU. For GPU use, move the module and inputs
+to the same device and keep the interface parameters and buffers in float32.
+
+    import torch
+    from cali import LinearInterface
+
+    interface = LinearInterface.load("../interfaces/S_B.npz")
+    z = torch.zeros(1, 256, 768)     # replace with normalized latent tokens
+    a = interface(z)
+    z_back = interface.inverse(a)
+
+Each file contains float32 W [D,D], b [D] and Winv [D,D]. Tokens are row
+vectors with channels last. Use a = z @ W + b before flow training and
+z = (a - b) @ Winv before decoding generated tokens. Select the file for
+the matching tokenizer and latent normalization. No separate mean is needed.
+
+To shape a new interface, supply a fixed training-token mean mu [D], token
+batch z [B,H*W,D], times t [B], Gaussian noise eps [B,D,H,W] and a callable
+velocity(noisy_latents, t) that carries any class labels in a closure.
+
+    from cali import SymInterface, joint_losses
+
+    shaper_map = SymInterface(mu)   # initialize once
+    S, Sinv = shaper_map.S_pair()
+    a = shaper_map(z, S).transpose(1, 2).reshape_as(eps)
+    flow, ref = joint_losses(velocity, a, t, eps, Sinv)
+    loss = flow + ref
+
+For x-prediction, return (a_t - x_hat) / max(t, 0.05) in float32 for each
+example. The reference term detaches the entire velocity error, so it only
+updates the interface through Sinv. After shaping, shaper_map.export_linear()
+returns a frozen CPU module. Continue or restart the learner using flow alone.
+
+Adapted from sym_iface.py, linear_iface.py, interface.py and train_sym.py.
+The x-prediction conversion follows v28.py. This extract adds NPZ loading,
+infers D, and uses ordinary autograd for one batch. It omits the training
+driver, gradient accumulation, optimizer, scheduling, EMA, diagnostics,
+tokenizers, model weights, sampling and evaluation.
