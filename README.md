@@ -1,7 +1,5 @@
 # Capacity-Aware Latent Interface (CALI)
 
-> **Last Edited By:** Codex (GPT-6)
-
 Research materials for *Small Generative Models Learn Better in Latent Coordinates Shaped by Large Ones* by Shiyu Chen and Jinjia Zhou, Hosei University.
 
 CALI learns an invertible change of coordinates for a frozen visual tokenizer. A wide generative model shapes the interface. A new model then trains in the frozen coordinates and applies the inverse before decoding.
